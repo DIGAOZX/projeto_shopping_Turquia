@@ -17,7 +17,8 @@ O objetivo final é fornecer insights acionáveis para campanhas de marketing di
 ## 🖼️ Visualizações do Projeto
 
 *(Coloque aqui um print do seu Gráfico 3D ou do Gráfico de Dispersão 2D)*
-![Clusters Visual](https://via.placeholder.com/800x400?text=Insira+aqui+o+Print+dos+Clusters)
+<img width="980" height="680" alt="image" src="https://github.com/user-attachments/assets/faf61af0-593a-4f9c-af2f-2667430b5990" />
+
 
 ---
 
